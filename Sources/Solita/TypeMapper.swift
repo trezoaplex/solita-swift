@@ -1,6 +1,6 @@
 import Foundation
 import Beet
-import BeetSolana
+import BeetTrezoa
 import PathKit
 
 public typealias ForceFixable = (IdlType) -> Bool
@@ -35,7 +35,7 @@ public class TypeMapper {
     public static var defaultPrimaryTypeMap: PrimaryTypeMap {
         var supported: Dictionary<String, SupportedTypeDefinition> = [:]
         BeetSupportedTypeMap.forEach { supported[$0.0] = $0.1 }
-        BeetSolanaSupportedTypeMap.forEach { supported[$0.0] = $0.1 }
+        BeetTrezoaSupportedTypeMap.forEach { supported[$0.0] = $0.1 }
         return supported
     }
     

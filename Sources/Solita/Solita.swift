@@ -288,7 +288,7 @@ public class Solita {
         let programIdConsts =
 """
 import Foundation
-import Solana
+import Trezoa
 
 /**
 * Program address
@@ -349,7 +349,7 @@ let package = Package(
             name: "\(projectName)",
             dependencies: [
                 "Beet",
-                .product(name: "BeetSolana", package: "solita-swift")
+                .product(name: "BeetTrezoa", package: "solita-swift")
             ]),
     ]
 )

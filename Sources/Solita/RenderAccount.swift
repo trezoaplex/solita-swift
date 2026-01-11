@@ -361,7 +361,7 @@ public struct \(self.accountDataClassName): \(self.accountDataArgsTypeName) {
                 if let data = pureData.data?.value {
                     onComplete(.success(\(self.accountDataClassName).deserialize(buf: data).0))
                 } else {
-                    onComplete(.failure(SolanaError.nullValue))
+                    onComplete(.failure(TrezoaError.nullValue))
                 }
             case .failure(let error):
                 onComplete(.failure(error))

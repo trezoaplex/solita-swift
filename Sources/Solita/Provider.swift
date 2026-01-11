@@ -1,10 +1,10 @@
 import Foundation
-import Solana
+import Trezoa
 
 class Provider {
-    let solana: Solana
-    init(solana: Solana, wallet: Wallet) {
-        self.solana = solana
+    let trezoa: Trezoa
+    init(trezoa: Trezoa, wallet: Wallet) {
+        self.trezoa = trezoa
     }
 
     func send(

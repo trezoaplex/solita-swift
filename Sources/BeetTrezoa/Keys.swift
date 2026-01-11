@@ -1,16 +1,16 @@
 import Foundation
 import Beet
-import Solana
+import Trezoa
 
-public let BEET_SOLANA_PACKAGE = "BeetSolana"
-public let SOLANA_WEB3_PACKAGE = "Solana"
+public let BEET_SOLANA_PACKAGE = "BeetTrezoa"
+public let SOLANA_WEB3_PACKAGE = "Trezoa"
 
 /**
- * De/Serializer for solana {@link PublicKey}s aka `publicKey`.
+ * De/Serializer for trezoa {@link PublicKey}s aka `publicKey`.
  *
  * ## Using PublicKey Directly
  *
- * @category beet/solana
+ * @category beet/trezoa
  */
 public class BeetPublicKey: ScalarFixedSizeBeet {
     public var description: String = "PublicKey"

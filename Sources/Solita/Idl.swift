@@ -1,6 +1,6 @@
 import Foundation
 import Beet
-import BeetSolana
+import BeetTrezoa
 
 protocol ParseableIDL: Decodable {
     var version: String { get }
@@ -201,7 +201,7 @@ public struct IdlDataEnumVariant: Decodable {
 
 public indirect enum IdlType: Decodable {
     case beetTypeMapKey(BeetTypeMapKey)
-    case publicKey(BeetSolanaTypeMapKey)
+    case publicKey(BeetTrezoaTypeMapKey)
     case idlTypeDefined(IdlTypeDefined)
     case idlTypeOption(IdlTypeOption)
     case idlTypeVec(IdlTypeVec)

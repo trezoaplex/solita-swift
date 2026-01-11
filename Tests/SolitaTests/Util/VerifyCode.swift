@@ -32,7 +32,7 @@ let package = Package(
         .target(
             name: "Generated",
             dependencies: [
-                .product(name: "BeetSolana", package: "solita-swift"),
+                .product(name: "BeetTrezoa", package: "solita-swift"),
                 "Beet"
             ]),
     ]

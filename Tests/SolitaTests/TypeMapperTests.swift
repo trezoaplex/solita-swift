@@ -428,9 +428,9 @@ final class TypeMapperTests: XCTestCase {
             tm.serdePackagesUsed.insert(pack)
         }
         let imports = tm.importsUsed(fileDir: SOME_FILE_DIR, forcePackages: nil)
-        XCTAssert(imports.contains("import Solana"))
+        XCTAssert(imports.contains("import Trezoa"))
         XCTAssert(imports.contains("import Beet"))
-        XCTAssert(imports.contains("import BeetSolana"))
+        XCTAssert(imports.contains("import BeetTrezoa"))
         
         tm.clearUsages()
         

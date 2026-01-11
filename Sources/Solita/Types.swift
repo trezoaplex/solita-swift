@@ -1,6 +1,6 @@
 import Foundation
 import Beet
-import BeetSolana
+import BeetTrezoa
 
 public let IDL_FIELD_ATTR_PADDING = "padding"
 // -----------------
@@ -79,13 +79,13 @@ public func hasPaddingAttr(field: IdlField) -> Bool {
 }
 
 public let BEET_PACKAGE_STRING = "Beet"
-public let BEET_SOLANA_PACKAGE_STRING = "BeetSolana"
-public let SOLANA_WEB3_PACKAGE_STRING = "Solana"
-public let SOLANA_SPL_TOKEN_PACKAGE_STRING = "Solana"
+public let BEET_SOLANA_PACKAGE_STRING = "BeetTrezoa"
+public let SOLANA_WEB3_PACKAGE_STRING = "Trezoa"
+public let SOLANA_SPL_TOKEN_PACKAGE_STRING = "Trezoa"
 public let BEET_EXPORT_NAME_STRING = "Beet"
-public let BEET_SOLANA_EXPORT_NAME_STRING = "BeetSolana"
-public let SOLANA_WEB3_EXPORT_NAME_STRING = "Solana"
-public let SOLANA_SPL_TOKEN_EXPORT_NAME_STRING = "Solana"
+public let BEET_SOLANA_EXPORT_NAME_STRING = "BeetTrezoa"
+public let SOLANA_WEB3_EXPORT_NAME_STRING = "Trezoa"
+public let SOLANA_SPL_TOKEN_EXPORT_NAME_STRING = "Trezoa"
 
 public let PROGRAM_ID_PACKAGE = "<program-id>"
 public let PROGRAM_ID_EXPORT_NAME = "<program-id-export>"

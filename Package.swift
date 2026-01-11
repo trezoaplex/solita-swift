@@ -9,15 +9,15 @@ let package = Package(
             name: "Solita",
             targets: ["Solita"]),
         .library(
-            name: "BeetSolana",
-            targets: ["BeetSolana"]),
+            name: "BeetTrezoa",
+            targets: ["BeetTrezoa"]),
         .executable(
             name: "SolitaCLI",
             targets: ["SolitaCLI"]),
     ],
     dependencies: [
         .package(name: "Beet", url: "https://github.com/metaplex-foundation/beet-swift.git", from: "1.0.7"),
-        .package(name: "Solana", url: "https://github.com/metaplex-foundation/Solana.Swift.git", branch: "2.0.2"),
+        .package(name: "Trezoa", url: "https://github.com/metaplex-foundation/Trezoa.Swift.git", branch: "2.0.2"),
         .package(url: "https://github.com/kylef/PathKit.git", from: "0.9.0"),
         .package(url: "https://github.com/jakeheis/SwiftCLI", from: "6.0.0"),
     ],
@@ -27,17 +27,17 @@ let package = Package(
             dependencies: ["Solita", "SwiftCLI", "PathKit",]),
         .target(
             name: "Solita",
-            dependencies: ["Solana", "Beet", "PathKit", "BeetSolana"]),
+            dependencies: ["Trezoa", "Beet", "PathKit", "BeetTrezoa"]),
         .target(
-            name: "BeetSolana",
-            dependencies: ["Solana", "Beet"]),
+            name: "BeetTrezoa",
+            dependencies: ["Trezoa", "Beet"]),
         .testTarget(
-            name: "BeetSolanaTests",
+            name: "BeetTrezoaTests",
             dependencies: ["Solita", "Beet"],
             resources: [ .process("Resources")]),
         .testTarget(
             name: "SolitaTests",
-            dependencies: ["Solita", "Beet", "PathKit", "BeetSolana"],
+            dependencies: ["Solita", "Beet", "PathKit", "BeetTrezoa"],
             resources: [ .process("Resources")])
     ]
 )

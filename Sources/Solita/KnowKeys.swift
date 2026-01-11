@@ -1,5 +1,5 @@
 import Foundation
-import Solana
+import Trezoa
 
 public struct ResolvedKnownPubkey {
     let exp: String

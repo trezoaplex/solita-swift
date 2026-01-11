@@ -40,6 +40,6 @@ class SolitaRenderCommand: Command {
     }
 }
 
-let solanaCli = CLI(name: "solita")
-solanaCli.commands = [SolitaRenderCommand()]
-solanaCli.go()
+let trezoaCli = CLI(name: "solita")
+trezoaCli.commands = [SolitaRenderCommand()]
+trezoaCli.go()

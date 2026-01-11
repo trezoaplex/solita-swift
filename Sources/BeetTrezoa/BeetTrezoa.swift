@@ -1,7 +1,7 @@
 import Foundation
 import Beet
 
-public enum BeetSolanaTypeMapKey {
+public enum BeetTrezoaTypeMapKey {
     case keysTypeMapKey(KeysTypeMapKey)
     
     public var key: String {
@@ -12,7 +12,7 @@ public enum BeetSolanaTypeMapKey {
     }
 }
 
-public var BeetSolanaSupportedTypeMap: Dictionary<String, SupportedTypeDefinition> {
+public var BeetTrezoaSupportedTypeMap: Dictionary<String, SupportedTypeDefinition> {
     var supported: Dictionary<String, SupportedTypeDefinition> = [:]
     keysTypeMap.forEach { supported[$0.0.rawValue] = $0.1 }
     return supported

@@ -1,7 +1,7 @@
 import Foundation
 import XCTest
-@testable import BeetSolana
-import Solana
+@testable import BeetTrezoa
+import Trezoa
 import Beet
 
 func checkCases<U: Equatable>(
