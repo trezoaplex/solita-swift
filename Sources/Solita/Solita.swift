@@ -341,8 +341,8 @@ let package = Package(
                 targets: ["\(projectName)"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/metaplex-foundation/solita-swift.git", branch: "main"),
-        .package(name: "Beet", url: "https://github.com/metaplex-foundation/beet-swift.git", from: "1.0.7"),
+        .package(url: "https://github.com/trezoaplex-foundation/solita-swift.git", branch: "main"),
+        .package(name: "Beet", url: "https://github.com/trezoaplex-foundation/beet-swift.git", from: "1.0.7"),
     ],
     targets: [
         .target(

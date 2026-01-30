@@ -16,8 +16,8 @@ let package = Package(
             targets: ["SolitaCLI"]),
     ],
     dependencies: [
-        .package(name: "Beet", url: "https://github.com/metaplex-foundation/beet-swift.git", from: "1.0.7"),
-        .package(name: "Trezoa", url: "https://github.com/metaplex-foundation/Trezoa.Swift.git", branch: "2.0.2"),
+        .package(name: "Beet", url: "https://github.com/trezoaplex-foundation/beet-swift.git", from: "1.0.7"),
+        .package(name: "Trezoa", url: "https://github.com/trezoaplex-foundation/Trezoa.Swift.git", branch: "2.0.2"),
         .package(url: "https://github.com/kylef/PathKit.git", from: "0.9.0"),
         .package(url: "https://github.com/jakeheis/SwiftCLI", from: "6.0.0"),
     ],
