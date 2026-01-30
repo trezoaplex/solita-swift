@@ -14,7 +14,7 @@ class SolitaRenderCommand: Command {
     @Param var idlPath: String
     @Param var outputDir: String
     
-    @Key("-p", "--projectName", description: "Project Name")
+    @Key("-p", "--projectName", description: "Trezoa Name")
     var projectName: String?
     
     @Key("-a", "--accountsHaveImplicitDiscriminator", description: "Accounts have implicit discriminator (Default False).")
